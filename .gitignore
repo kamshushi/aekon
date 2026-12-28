@@ -1,0 +1,65 @@
+# Node dependencies and local package caches
+node_modules/
+.npm/
+.pnpm-store/
+
+# NestJS, Next.js and TypeScript build output
+dist/
+build/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.turbo/
+.cache/
+.eslintcache
+/.nest/
+
+# Generated Protobuf bindings. Keep the source contracts and generation scripts.
+/libs/contracts/generated/
+
+# Tests and coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+blob-report/
+
+# Local configuration and credentials. Templates must contain placeholders only.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+.envrc
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+
+# Local containers, persisted data and database dumps
+/compose.override.yml
+/compose.override.yaml
+/docker-compose.override.yml
+/docker-compose.override.yaml
+/.local/
+/infrastructure/**/data/
+/infrastructure/**/volumes/
+*.dump
+*.sql.gz
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.pid.lock
+
+# Editor, OS and temporary Office files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+.DS_Store
+Thumbs.db
+~$*
