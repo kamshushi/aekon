@@ -4,11 +4,11 @@
 
 ## Resume here
 
-- **Next** — [02 · Show reachability in Next.js](ROADMAP.md#t02). Ready to begin.
-- **Last verified product task** — [01 · Boot one NestJS Gateway](lessons/01.md). Five automated checks passed and Ahmed completed the study review.
-- **What works today** — npm workspaces, strict TypeScript build, Gateway liveness and HTTP tests. Run `npm.cmd run dev:gateway` from the root after installation. The listener is stopped after verification.
+- **Next** — [AEK-003 · Generate one typed contract](ROADMAP.md#t03).
+- **Last verified product task** — 02. The production build and two Playwright tests passed. Ahmed completed the study review.
+- **What works today** — Run `npm.cmd run dev:gateway` and `npm.cmd run dev:web` in separate terminals from the root. Open http://127.0.0.1:3010. Servers were stopped after verification.
 - **Known limitation** — Docker Compose CLI is present. The Docker Desktop Linux engine pipe was unavailable during the check. No containers were started. Recheck before task 05. This does not block 01.
-- **Next visible result** — a browser page that shows Gateway availability and supports retry without reloading. No frontend work has started.
+- **Next visible result** — Generate TypeScript from the Identity diagnostic contract and catch a mismatched message in the type checker.
 
 ## Environment observations
 
@@ -31,8 +31,8 @@ Node v24.18.0 · npm 12.2.3 · Git 2.35.1.windows.2 · Compose v2.27.1-desktop.1
 | Task | State | Evidence |
 |---|---|---|
 | [01 · Boot one NestJS Gateway](ROADMAP.md#t01) | Studied | [Lesson and test evidence](lessons/01.md) |
-| [02 · Show reachability in Next.js](ROADMAP.md#t02) | Ready | — |
-| [03 · Generate one typed contract](ROADMAP.md#t03) | Planned | — |
+| [02 · Show reachability in Next.js](ROADMAP.md#t02) | Studied | [Lesson and test evidence](lessons/02.md) |
+| [03 · Generate one typed contract](ROADMAP.md#t03) | Ready | — |
 | [04 · Cross a process boundary](ROADMAP.md#t04) | Planned | — |
 | [05 · Bring up one isolated database](ROADMAP.md#t05) | Planned | — |
 | [06 · Register a user atomically](ROADMAP.md#t06) | Planned | — |

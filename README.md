@@ -2,7 +2,7 @@
 
 Aekon is a multi-tenant issue tracker for teams. The goal of Phase 1 is to let a team create a workspace, invite members, configure a project and move issues across a Kanban board with a reliable history of every change.
 
-**Current stage** — Task 01 is verified. The NestJS Gateway serves a local liveness route. The browser and domain services are planned. [Check the task ledger](docs/learning/PROGRESS.md).
+**Current stage** — Task 02 is verified. The Next.js web app checks the NestJS Gateway and can retry after a failure. The domain services are planned. [Check the task ledger](docs/learning/PROGRESS.md).
 
 ## Run the Gateway
 
@@ -15,6 +15,12 @@ npm.cmd run dev:gateway
 ```
 
 Open [GET /health/live](http://127.0.0.1:3100/health/live) or run `curl.exe -i http://127.0.0.1:3100/health/live` in another terminal. Expect HTTP 200 with `{"service":"api-gateway","status":"ok"}`. Stop with Ctrl+C. Set PORT before launch to change the port. Restart after source edits.
+
+## Run the web app
+
+Leave the Gateway running. In a second terminal at the repository root, run `npm.cmd run dev:web` and open [Aekon on port 3010](http://127.0.0.1:3010). Stop the Gateway and press **Check again**. Restart the Gateway and press **Retry**. The page checks on load and on demand.
+
+Run `npm.cmd run test:web` for the production build and two Playwright tests. They use Chrome and ports 3200 and 3201. See [Lesson 02](docs/learning/lessons/02.md) for the network diagram, configuration and test instructions.
 
 ## Start here
 
