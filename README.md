@@ -2,13 +2,25 @@
 
 Aekon is a multi-tenant issue tracker for teams. The goal of Phase 1 is to let a team create a workspace, invite members, configure a project and move issues across a Kanban board with a reliable history of every change.
 
-**Current stage** — Planning and learning materials. The application has no runnable services or package manifests yet. [Check the task ledger](docs/learning/PROGRESS.md) for the latest verified behavior and next step.
+**Current stage** — Task 01 is verified. The NestJS Gateway serves a local liveness route. The browser and domain services are planned. [Check the task ledger](docs/learning/PROGRESS.md).
+
+## Run the Gateway
+
+Use Node 24.18.0 and npm 12.2.3 from the repository root. On Windows PowerShell, use npm.cmd. No Docker services are needed.
+
+```powershell
+npm.cmd ci
+npm.cmd run test:gateway
+npm.cmd run dev:gateway
+```
+
+Open [GET /health/live](http://127.0.0.1:3100/health/live) or run `curl.exe -i http://127.0.0.1:3100/health/live` in another terminal. Expect HTTP 200 with `{"service":"api-gateway","status":"ok"}`. Stop with Ctrl+C. Set PORT before launch to change the port. Restart after source edits.
 
 ## Start here
 
 1. Read the [learning process](docs/learning/README.md) to see how each change is built, tested and reviewed.
 2. Explore the [eight milestones and 44 tasks](docs/learning/ROADMAP.md).
-3. Start with [Task 01 · Boot one NestJS Gateway](docs/learning/lessons/01.md). Its first target is a local HTTP response from `GET /health/live`. The commands in that brief are planned for implementation.
+3. Study [Task 01 · Boot one NestJS Gateway](docs/learning/lessons/01.md) for the code walkthrough, test evidence and failure exercises.
 
 ## Planned architecture
 
@@ -30,6 +42,8 @@ Each domain service owns its PostgreSQL database and migrations. Services call e
 The planned local stack uses TypeScript, React, Next.js, NestJS, PostgreSQL, Kafka in KRaft mode, Docker Compose and OpenTelemetry. Each milestone adds the dependencies it needs.
 
 ## Study and verification
+
+Follow the [Git workflow](docs/learning/GIT_WORKFLOW.md) for task IDs, branch names, commit messages and squash merges.
 
 Each task includes a local demonstration, a failure case, a recovery check and a study question. Record the commands and observed results in a [lesson](docs/learning/lessons/TEMPLATE.md), then update the [progress tracker](docs/learning/PROGRESS.md). A verified implementation and a completed study review are separate checkpoints.
 

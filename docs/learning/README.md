@@ -6,6 +6,8 @@
 
 ## Work in small, complete steps
 
+Use the [Git workflow](GIT_WORKFLOW.md) for each task. Keep its ID across code, tests, lessons and review. The squash commit on main is the checkpoint for revisiting that lesson.
+
 Begin with a browser that can tell whether the Gateway is reachable. Add a real internal gRPC call, watch it fail and inspect the logs. Then give Identity a database. This order makes it possible to explain one network or persistence boundary at a time.
 
 Use one long-lived repository with a local Git checkpoint for each verified task once implementation begins. Keep explanations, test evidence and code together. Select a task by ID even when starting a fresh chat. Use the progress ledger as the source of truth for status. Each lesson preserves the state at its own checkpoint. When revisiting an older checkpoint, use a separate worktree and isolated data so the current database stays intact.
