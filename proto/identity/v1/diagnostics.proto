@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package identity.v1;
+
+// Teaching probe for the Gateway-to-Identity connection. It carries no user data.
+service IdentityDiagnostics {
+  rpc Ping(PingRequest) returns (PingResponse);
+}
+
+message PingRequest {
+  string request_id = 1;
+}
+
+message PingResponse {
+  string request_id = 1;
+  string service = 2;
+}

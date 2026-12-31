@@ -5,13 +5,24 @@
   "engines": {
     "node": "24.x"
   },
-  "workspaces": ["apps/*"],
+  "workspaces": [
+    "apps/*"
+  ],
   "scripts": {
+    "generate-proto": "node scripts/generate-proto.cjs",
+    "test:contracts": "npm run generate-proto && tsc -p tsconfig.contracts.json",
     "dev:web": "npm run dev --workspace @aekon/web",
     "build:web": "npm run build --workspace @aekon/web",
     "test:web": "npm run build:gateway && npm run build:web && npm test --workspace @aekon/web",
     "dev:gateway": "npm run dev --workspace @aekon/api-gateway",
     "build:gateway": "npm run build --workspace @aekon/api-gateway",
     "test:gateway": "npm test --workspace @aekon/api-gateway"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "protoc": "36.2.0",
+    "rxjs": "7.8.2",
+    "ts-proto": "2.25.22",
+    "typescript": "5.9.3"
   }
 }

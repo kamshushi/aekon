@@ -2,7 +2,7 @@
 
 Aekon is a multi-tenant issue tracker for teams. The goal of Phase 1 is to let a team create a workspace, invite members, configure a project and move issues across a Kanban board with a reliable history of every change.
 
-**Current stage** — Task 02 is verified. The Next.js web app checks the NestJS Gateway and can retry after a failure. The domain services are planned. [Check the task ledger](docs/learning/PROGRESS.md).
+**Current stage** — Task 03 is complete. The Next.js web app checks the NestJS Gateway. Run `npm.cmd run test:contracts` to generate and type-check the Identity probe. [Read Lesson 03](docs/learning/lessons/03.md) · [Check the task ledger](docs/learning/PROGRESS.md).
 
 ## Run the Gateway
 
